@@ -57,7 +57,7 @@ from departamento d inner join funcionario f on d.cod_dpto = f.cod_dpto group by
 select nome_func, salario,
 	case
 		when salario < 3500 then 'baixa'
-        when salario > 3501 and < 4999 then 'média'
+        when salario < 5000 then 'média'
         else 'alta'
 	end as faixa
 from funcionario;
